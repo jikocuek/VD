@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CODE2VIDEO STUDIO</string>
+    <string name="home">Home</string>
+    <string name="editor">Editor</string>
+    <string name="preview">Preview</string>
+    <string name="projects">Projects</string>
+    <string name="settings">Settings</string>
+</resources>
