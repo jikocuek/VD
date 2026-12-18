@@ -91,7 +91,6 @@ dependencies {
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
 
     // Accompanist for system UI
-    implementation("com.google.accompanist:accompanist-systemuicontroller:0.36.0")
 
     // Gson for project serialization
     implementation("com.google.code.gson:gson:2.11.0")
